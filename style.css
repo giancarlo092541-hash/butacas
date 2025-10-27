@@ -1,0 +1,41 @@
+.container {
+  perspective: 1000px;
+  margin-top: 30px;
+}
+
+.screen {
+  background: #fff;
+  height: 70px;
+  width: 80%;
+  margin: 15px auto;
+  transform: rotateX(-45deg);
+  box-shadow: 0 3px 10px rgba(255, 255, 255, 0.7);
+}
+
+.row {
+  display: flex;
+  justify-content: center;
+}
+
+.seat {
+  background-color: #444451;
+  height: 25px;
+  width: 25px;
+  margin: 5px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.seat.selected {
+  background-color: #6feaf6;
+}
+
+.seat.occupied {
+  background-color: #ff5252;
+  cursor: not-allowed;
+}
+
+.seat:hover:not(.occupied) {
+  transform: scale(1.2);
+}
